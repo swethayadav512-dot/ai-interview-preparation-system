@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Result</title>
+
+<style>
+
+body{
+
+text-align:center;
+
+padding-top:100px;
+
+background:#f0fff0;
+
+}
+
+.score{
+
+font-size:35px;
+
+color:blue;
+
+}
+
+.feedback{
+
+color:green;
+
+font-size:22px;
+
+}
+
+button{
+
+padding:10px 20px;
+
+margin:10px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>
+
+Interview Completed
+
+</h1>
+
+<p class="score">
+
+Score:
+8/10
+
+</p>
+
+<p id="feedback"
+class="feedback">
+
+Loading...
+
+</p>
+
+<script>
+
+var feedback=[
+
+"Excellent Performance",
+
+"Good Job",
+
+"Keep Practicing",
+
+"Improve Technical Skills"
+
+];
+
+var random=
+
+Math.floor(
+Math.random()*4
+);
+
+document
+.getElementById(
+"feedback"
+)
+.innerHTML=
+
+"AI Feedback: "
+
++
+
+feedback[random];
+
+</script>
+
+<br>
+
+<a href="dashboard.html">
+
+<button>
+
+Try Again
+
+</button>
+
+</a>
+
+<a href="certificate.html">
+
+<button>
+
+Certificate
+
+</button>
+
+</a>
+
+</body>
+
+</html>

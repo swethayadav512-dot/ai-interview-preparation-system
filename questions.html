@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Interview Questions</title>
+
+<style>
+
+body{
+text-align:center;
+padding:50px;
+background:#f0f8ff;
+}
+
+textarea{
+width:300px;
+height:100px;
+}
+
+button{
+padding:10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Interview Questions</h1>
+
+<p>What is HTML?</p>
+
+<textarea id="ans"></textarea>
+
+<br><br>
+
+<button onclick="checkAnswer()">
+Submit
+</button>
+
+<script>
+
+function checkAnswer(){
+
+var answer =
+document.getElementById("ans")
+.value.toLowerCase();
+
+if(answer.includes("markup"))
+{
+alert("Score: 8/10");
+}
+
+else
+{
+alert("Score: 2/10");
+}
+
+}
+
+</script>
+
+</body>
+
+</html>
